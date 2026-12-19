@@ -1,4 +1,4 @@
-hi, i'm Mohamed Benaissa (hazard).
+hi, i'm Mohamad Benaissa (hazard).
 
 1337 student (42 network). mostly writing C right now and learning how linux and operating systems work under the hood.
 
@@ -9,4 +9,5 @@ hi, i'm Mohamed Benaissa (hazard).
 - [push_swap](https://github.com/Theonlyhazard/push_swap) - sorting ints using two stacks and a limited op set
 
 ### contact
-hazardzeroone@gmail.com
+- hazardzeroone@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/mohamad-benaissa-dev/)
